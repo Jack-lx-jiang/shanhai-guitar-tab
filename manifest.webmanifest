@@ -1,0 +1,26 @@
+{
+  "name": "山海 · 草东没有派对 筑筑吉他谱",
+  "short_name": "山海吉他谱",
+  "description": "《山海》- 草东没有派对（筑筑吉他部分）Drop D 交互式总谱（五线谱+六线谱、变速播放、段落循环、离线练琴）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#18181b",
+  "theme_color": "#18181b",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
